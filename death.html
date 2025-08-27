@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Life Timeline Prediction</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f2f2f2;
+      text-align: center;
+    }
+
+    section {
+      padding: 40px;
+      min-height: 100vh;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    form {
+      background: white;
+      display: inline-block;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: left;
+    }
+
+    form label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+
+    form input, form select {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #0077cc;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+   
+    .timeline {
+      margin-top: 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 80%;
+      margin-left: auto;
+      margin-right: auto;
+      position: relative;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: #ccc;
+      z-index: 0;
+    }
+
+    .person, .grave {
+      z-index: 1;
+      width: 80px;
+    }
+
+    .person {
+      position: relative;
+      left: 20%;
+    }
+
+    .grave {
+      position: relative;
+      right: 0;
+    }
+  </style>
+</head>
+<body>
+
+ 
+  <section id="formPage">
+    <h1>Enter Your Details</h1>
+    <form action="#resultPage">
+      <label>Name</label>
+      <input type="text" required>
+
+      <label>Date of Birth</label>
+      <input type="date" required>
+
+      <label>Sex</label>
+      <select required>
+        <option>Choose</option>
+        <option>Male</option>
+        <option>Female</option>
+      </select>
+
+      <label>Do you smoke?</label>
+      <select>
+        <option>Choose</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+
+      <label>BMI</label>
+      <select>
+        <option>Under 25</option>
+        <option>25 - 30</option>
+        <option>Above 30</option>
+      </select>
+
+      <a href="#resultPage" class="btn">Continue</a>
+    </form>
+  </section>
+
+
+  <section id="resultPage">
+    <h1>Your Life Timeline</h1>
+    <p>Based on your inputs, here is your estimated life journey:</p>
+    <div class="timeline">
+     
+      <img src="https://cdn-icons-png.flaticon.com/512/2922/2922506.png" class="person" alt="Person">
+
+      
+      <img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" class="grave" alt="Graveyard">
+    </div>
+    <p style="margin-top:30px;">The closer the person is to the grave, the fewer years left. The farther, the more years ahead.</p>
+  </section>
+
+</body>
+</html>
